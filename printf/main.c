@@ -3,11 +3,11 @@
 
 int main()
 {
-    int a = 10;
-    char *b ="kemal";
-    int x = printf("mustafa%d%s", a,b);
-    printf("%d", x);
+    int a = -10;
+    char *str = "";
+    int x = printf("mustafa%i", a);
+    printf("%d\n", x);
 
-    int y = ft_printf("mustafa%d%s", a, b);
-    printf("----%d", y);
+    int y = ft_printf("mustafa%i", a);
+    printf("%d\n", y);
 }
